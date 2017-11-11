@@ -1,6 +1,6 @@
 * **Práctica Web Scraping.docx** - Respuestas a las preguntas de la práctica.
-* **GraficoGreenHouseGas1.pdf** - Línea de tendencia o regresión sobre el inventario de gases de efecto invernadero en la UE.
-* **GraficoGreenHouseGas2.pdf** - Inventario de gases de efecto invernadero en la UE. Muestra de 4 países con respecto al total de la UE.
+* **GraficoGreenHouseGas1.pdf** - Anexo a la pregunta 7. Línea de tendencia o regresión sobre el inventario de gases de efecto invernadero en la UE.
+* **GraficoGreenHouseGas2.pdf** - Anexo a la pregunta 7. Inventario de gases de efecto invernadero en la UE. Muestra de 4 países con respecto al total de la UE.
 * **webScraper.py** - Script escrito en Python 3 que recolecta los datos desde la web de Eurostat.
 
 Dentro del directorio **ficherosCSV** se encuentran varios ficheros de datos producidos por el script. Todos muestran:
