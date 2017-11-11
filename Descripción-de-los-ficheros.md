@@ -6,7 +6,7 @@
 Dentro del directorio **ficherosCSV** se encuentran varios ficheros de datos producidos por el script. Todos muestran:
 
 * En el eje vertical un país de la Unión, además de incluir una fila que representa el agregado total de los 28 países.
-* En el eje horizontal, los años que van desde 1990 hasta 2015. Incluye además cuatro columnas correspondientes a los valores mínimo y máximo, desviación estándar y varianza de los valores por cada país.
+* En el eje horizontal, los años que van desde 1990 hasta 2015. Incluye además cuatro columnas correspondientes a los valores mínimo y máximo, desviación estándar y varianza de los valores. Además de un punto representativo para geolocalizar cada país.
 
 Cada uno de los ficheros CSV muestra los valores referidos a un sector de emisión de gases de efecto invernadero particular. Se explica a continuación:
 
